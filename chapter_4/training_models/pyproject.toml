@@ -1,0 +1,16 @@
+[project]
+name = "training-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Danihmn", email = "daniel.bezerra.mult@gmail.com" }]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+training-models = "training_models:main"
