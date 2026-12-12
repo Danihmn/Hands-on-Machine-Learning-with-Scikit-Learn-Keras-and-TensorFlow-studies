@@ -8,7 +8,7 @@ My study projects based on the book **Hands-On Machine Learning with Scikit-Lear
 |---|---|---|---|
 | 1 – The Machine Learning Landscape | [Life Satisfaction vs. GDP per Capita](chapter_1/linear_regression_gpd_per_capita) | Predicts life satisfaction from GDP per capita, comparing Linear Regression (model-based) with k-Nearest Neighbors (instance-based). | Done |
 | 2 – End-to-End Machine Learning Project | [California Housing Prices](chapter_2/end_to_end_ml_project) | Predicts median house values with a full workflow: data exploration, preprocessing pipelines, model comparison, hyperparameter tuning and test evaluation. | Done |
-| 3 – Classification | [MNIST](chapter_3/mnist) | Classifies handwritten digits and studies classification performance metrics. | In progress |
+| 3 – Classification | [MNIST](chapter_3/mnist) | Classifies handwritten digits (binary and multiclass) and studies performance metrics: confusion matrix, precision/recall, ROC curve and error analysis. | Done |
 
 ## Repository structure
 
