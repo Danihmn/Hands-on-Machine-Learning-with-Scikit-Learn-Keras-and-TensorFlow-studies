@@ -1,7 +1,7 @@
 [project]
 name = "training-models"
 version = "0.1.0"
-description = "Add your description here"
+description = "Training models: normal equation, gradient descent, polynomial regression, learning curves and regularization"
 readme = "README.md"
 authors = [{ name = "Danihmn", email = "daniel.bezerra.mult@gmail.com" }]
 requires-python = ">=3.14"
