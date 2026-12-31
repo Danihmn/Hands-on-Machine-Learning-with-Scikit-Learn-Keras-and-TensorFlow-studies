@@ -39,13 +39,13 @@ My study projects based on the book **Hands-On Machine Learning with Scikit-Lear
 Clone the repository:
 
 ```bash
-git clone https://github.com/Danihmn/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensowFlow-studies.git
+git clone https://github.com/Danihmn/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow-studies.git
 ```
 
 Each project manages its own dependencies. Go to the project folder, for example:
 
 ```bash
-cd Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensowFlow-studies/chapter_2/end_to_end_ml_project
+cd Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow-studies/chapter_2/end_to_end_ml_project
 ```
 
 Install the dependencies:
