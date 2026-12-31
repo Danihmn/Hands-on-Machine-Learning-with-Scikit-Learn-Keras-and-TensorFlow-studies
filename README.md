@@ -10,6 +10,7 @@ My study projects based on the book **Hands-On Machine Learning with Scikit-Lear
 | 2 – End-to-End Machine Learning Project | [California Housing Prices](chapter_2/end_to_end_ml_project) | Predicts median house values with a full workflow: data exploration, preprocessing pipelines, model comparison, hyperparameter tuning and test evaluation. | Done |
 | 3 – Classification | [MNIST](chapter_3/mnist) | Classifies handwritten digits (binary and multiclass) and studies performance metrics: confusion matrix, precision/recall, ROC curve and error analysis. | Done |
 | 4 – Training Models | [Training Models](chapter_4/training_models) | Studies how models are trained: normal equation, gradient descent, polynomial regression, learning curves, regularization, and logistic and softmax regression. | Done |
+| 5 – Support Vector Machines | [Support Vector Machines](chapter_5/support_vector_machines) | Studies SVM classification: linear SVM, the `C` parameter, decision boundary and margins, and polynomial features for nonlinear data. | In progress |
 
 ## Repository structure
 
@@ -21,8 +22,10 @@ My study projects based on the book **Hands-On Machine Learning with Scikit-Lear
 │   └── end_to_end_ml_project/
 ├── chapter_3/
 │   └── mnist/
-└── chapter_4/
-    └── training_models/
+├── chapter_4/
+│   └── training_models/
+└── chapter_5/
+    └── support_vector_machines/
 ```
 
 ## Tech stack
